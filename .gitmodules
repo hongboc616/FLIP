@@ -1,0 +1,6 @@
+[submodule "methods/SeqLip"]
+	path = methods/SeqLip
+	url = https://github.com/avirmaux/lipEstimation.git
+[submodule "methods/lipMIP"]
+	path = methods/lipMIP
+	url = https://github.com/gandhiy/lipMIP.git
