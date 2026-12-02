@@ -1,4 +1,6 @@
-This project is the codes for the paper [**"FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"**](https://openreview.net/forum?id=TJXYYcODy8). This work is honored to be selected as a **NeurIPS 2026 Oral paper** and enables global Lipschitz constant estimation for large-scale neural networks in seconds.
+# FLIP
+
+This project is the codes for the paper [**"FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"**](https://openreview.net/forum?id=TJXYYcODy8). This work is honored to be selected as a **NeurIPS 2026 Oral paper** and enables global Lipschitz constant estimation for large-scale neural networks with over 100M parameters in seconds.
 
 This project incorporates seven methods for estimating the Lipschitz constants of neural networks. The sources of their implementations are as follows:
 
@@ -21,6 +23,8 @@ This project incorporates seven methods for estimating the Lipschitz constants o
 This project was tested with Python 3.9. The standard dependencies are listed in `requirements.txt` and can be installed using the following command:
 
 ```bash
+git clone --recurse-submodules https://github.com/hongboc616/FLIP.git
+cd FLIP
 pip install -r requirements.txt
 ```
 
@@ -36,7 +40,7 @@ Run the following shell commands to estimate the Lipschitz constants of various 
 
 - `experiment_random_large_nn.sh`: Lipschitz estimation on randomly generated large networks (width 1000), with depths ranging from 2 to 100. The results are saved to `results/random_large_nn.jsonl`.
 
-- `train_on_svhn.sh`: Train the large neural networks (width 1000) on the SVHN dataset, with depths ranging from 2 to 60. The model weights are saved in `trained_weights/` directory.
+- `train_on_svhn.sh`: Download the SVHN dataset to `data/` and train large networks (width 1000) on it, with depths ranging from 2 to 60. The model weights are saved in `trained_weights/` directory.
 
 - `experiment_trained_nn.sh`: Lipschitz estimation on the resulting trained large networks. The results are saved to `results/trained_nn.jsonl`.
 
