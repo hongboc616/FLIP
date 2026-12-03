@@ -1,6 +1,6 @@
 # FLIP
 
-This project is the codes for the paper [**"FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"**](https://openreview.net/forum?id=TJXYYcODy8). This work is honored to be selected as a **NeurIPS 2026 Oral paper** and enables global Lipschitz constant estimation for large-scale neural networks with over 100M parameters in seconds.
+This project is the codes for the paper [**"FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"**](https://arxiv.org/abs/2612.04353). This work is honored to be selected as a **NeurIPS 2026 Oral paper** and enables global Lipschitz constant estimation for large-scale neural networks with over 100M parameters in seconds.
 
 This project incorporates seven methods for estimating the Lipschitz constants of neural networks. The sources of their implementations are as follows:
 
@@ -14,7 +14,7 @@ This project incorporates seven methods for estimating the Lipschitz constants o
 
 - `methods/ECLipsE` is cloned from [ECLipsE](https://github.com/YuezhuXu/ECLipsE/tree/main/src/eclipse_nn).
 
-- `methods/LipDiff` is cloned from [LipDiff](https://github.com/z1w/LipDiff).
+- `methods/LipDiff` is cloned from [LipDiff](https://github.com/z1w/LipDiff/tree/410e84345ed95dad4dac49b7572337ce1411fca9).
 
 - `methods/lipMIP` is cloned from [lipMIP](https://github.com/gandhiy/lipMIP).
 
